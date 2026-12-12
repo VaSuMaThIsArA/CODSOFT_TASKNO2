@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Neon Calculator</title>
+    <style>
+        body{
+            background: #050505;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .calculator{
+            width: 300px;
+            padding: 20px;
+            border-radius: 20px;
+            background: #111;
+            box-shadow: 0 0 25px cyan ;
+        }
+        .display{
+            padding: 20px;
+            margin-bottom: 15px;
+            text-align: right;
+            color: cyan;
+            background: transparent;
+            border:none;
+            outline: none;
+            border-radius: 10px;
+            box-shadow: 0 0 15px cyan;
+            text-shadow: 0 0 10px #00ffff;
+        }
+       #display {
+    width: 90%;
+    height: 55px;
+
+    background: transparent !important;
+    border: none !important;
+    outline: none;
+
+    color: #00ffff;
+    font-size: 30px;
+    text-align: right;
+
+    text-shadow: 0 0 10px #00ffff;
+    box-shadow: none;
+    appearance: none;
+}
+        .button{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 10px;
+        }
+        button{
+            padding: 18px;
+            border: 1px solid cyan;
+            border-radius:10px;
+            background: #111;
+            color: white;
+            font-size: 18px;
+            box-shadow: 0 0 8px cyan;
+        }
+        .operator,.equal{
+            color: cyan;
+        }
+    </style>
+   
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <input type="text" id="display" value="0" >
+        </div>
+
+            <div class="buttons">
+                <button>Ac</button>
+                <button>*</button>
+                <button>%</button>
+                <button class="operator">/</button>
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button class="operator">*</button>
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button class="operator">-</button>
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button class="operator">+</button>
+                <button>0</button>
+                <button>.</button>
+                <button class="equal">=</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>
